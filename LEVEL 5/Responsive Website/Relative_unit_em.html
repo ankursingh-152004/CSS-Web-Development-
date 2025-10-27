@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Relative Unit:em</title>
+    <style>
+        *{margin: 0;padding: 0;}
+        #first{background-color: aqua;height: 100px;width: 200px;font-size: 10px;}
+        #second{
+        background-color: blueviolet;
+        height: 60%;width: 50%;
+        font-size: 2.5em; 
+        /* size according to parent element */
+        }
+    </style>
+</head>
+<body>
+    <div id="first">first div 
+        <div id="second">Second div</div>
+    </div>
+</body>
+</html>

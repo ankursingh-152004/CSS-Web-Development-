@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Practice set 7</title>
+    <style>
+        .progress_container{
+            height: 25px;
+            background-color:gray;
+            width: 90%;
+            border: 2px solid black;
+            border-radius: 20px;
+            position: relative;
+            left: 4%;
+        }
+        .progress_bar{
+            background-color: chartreuse;
+            height: 100%;
+            border-radius: 20px;
+            animation: animate_progress 3s ease-in infinite 1s ;
+        }
+        @keyframes animate_progress {
+            from{width: 0%;}
+            90%{width: 95%;}
+            95%{width: 70%;}
+            to{width: 100%;}
+        }
+    </style>
+</head>
+<body>
+    <div class="progress_container">
+        <div class="progress_bar"></div>
+    </div>
+</body>
+</html>

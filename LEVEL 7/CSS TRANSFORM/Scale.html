@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS TRANSFORM</title>
+    <style>
+        .box{
+            height: 100px;
+            width: 100px;
+            border: 2px solid black;
+            border-radius: 5px;
+            background-color: pink;
+            position: relative;
+            top: 50px;
+            left: 50px;
+            transition: all 4s ease-in;
+            font-weight: bolder;
+            font-size: medium;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+        .box:hover{
+            background-color: chocolate;
+            transform: scale(2)
+            /* transform:rotate: scale(),scalex(),scaley(); */
+        }
+    </style>
+
+</head>
+<body>
+    <div id="box" class="box">Rotate</div>
+</body>
+</html>
